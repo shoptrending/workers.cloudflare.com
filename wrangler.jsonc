@@ -1,5 +1,5 @@
 {
-  "name": "workers-cloudflare-com-remix",
+  "name": "cloudflare-site",
   "main": "./server.js",
   "workers_dev": true,
   "compatibility_date": "2025-08-01",
